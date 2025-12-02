@@ -1,0 +1,26 @@
+{
+  "name": "testing-automation-agent",
+  "version": "1.0.0",
+  "description": "React-based testing automation agent with LangChain and Playwright integration",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && node index.js",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install",
+    "install-browsers": "node install-browsers.js",
+    "setup": "npm run install-all && npm run install-browsers",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["testing", "automation", "react", "langchain", "playwright"],
+  "author": "Testing Agent",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "workspaces": [
+    "client",
+    "server"
+  ]
+}

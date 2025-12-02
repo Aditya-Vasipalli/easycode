@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+*/node_modules/
+.github/
+# Python Virtual Environment
+.venv/
+*.pyc
+__pycache__/
+
+# Environment Variables
+.env
+*.env.local
+*.env.production
+
+# Generated Scripts and Reports
+server/scripts/
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build Output
+build/
+dist/
+client/build/
+
+# Temporary Files
+*.tmp
+*.temp
+
+# Playwright Browsers Cache
+.cache/
+ms-playwright/
