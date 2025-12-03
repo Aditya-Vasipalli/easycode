@@ -1,8 +1,8 @@
-# 🤖 AI Testing Automation Agent
+#  AI Testing Automation Agent
 
 A comprehensive React-based testing automation agent that automates the entire testing workflow from test case generation to execution and reporting.
 
-## 🎯 Features
+## Features
 
 - **Automated Test Generation**: Generate Gherkin test scripts from natural language instructions
 - **Web Scraping**: Use Playwright to automatically detect UI elements on target websites
@@ -12,7 +12,7 @@ A comprehensive React-based testing automation agent that automates the entire t
 - **User-Friendly Interface**: Clean React frontend with step-by-step workflow visualization
 - **Real Browser Automation**: Watch tests execute with mouse clicks and interactions
 
-## 🏗️ Architecture
+## Architecture
 
 ### Frontend (React)
 - Modern React application with TypeScript
@@ -31,13 +31,13 @@ A comprehensive React-based testing automation agent that automates the entire t
 - **McpService**: Playwright-based web scraping and automation script generation
 - **TestExecutionService**: Python script execution and report generation
 
-## 🚀 Quick Start
+## Quick Start
 
-✅ **Everything is already installed and configured!**
+ **Everything is already installed and configured!**
 
 ### Get Your FREE Cohere API Key (5 minutes)
 
-👉 **See detailed guide: [COHERE_SETUP.md](COHERE_SETUP.md)**
+ **See detailed guide: [COHERE_SETUP.md](COHERE_SETUP.md)**
 
 1. Go to https://dashboard.cohere.com/api-keys
 2. Sign up (free, no credit card needed)
@@ -57,17 +57,17 @@ This starts:
 ### Without API Key?
 
 No problem! The system works in **demo mode** with hardcoded templates. You'll still see:
-- ✅ Web scraping
-- ✅ Gherkin generation (generic templates)
-- ✅ Python script generation
-- ✅ Real browser automation
-- ✅ Test reports
+- Web scraping
+- Gherkin generation (generic templates)
+- Python script generation
+- Real browser automation
+- Test reports
 
 Get the API key later for **AI-powered custom test generation**.
 
-📖 **Full documentation**: [SETUP_COMPLETE.md](SETUP_COMPLETE.md)
+ **Full documentation**: [SETUP_COMPLETE.md](SETUP_COMPLETE.md)
 
-## 📖 Usage
+## Usage
 
 ### Step 1: Input Details
 - Enter the website URL you want to test
@@ -86,7 +86,7 @@ Get the API key later for **AI-powered custom test generation**.
 - Get a comprehensive test report with execution details
 - View screenshots and logs from the test execution
 
-## 🛠️ API Endpoints
+## API Endpoints
 
 ### Gherkin Generation
 - `POST /api/generate-gherkin` - Generate Gherkin script from URL and instructions
@@ -123,50 +123,9 @@ CORS_ORIGIN=http://localhost:3000
 ```
 
 ### AI Configuration
-
-The agent uses **Cohere AI** through LangChain:
-- ✅ **FREE tier**: 1000 API calls/month
-- ✅ **No credit card required**
-- ✅ **Perfect for testing automation**
-- 📖 Setup guide: [COHERE_SETUP.md](COHERE_SETUP.md)
-```
-easycode/
-├── client/                 # React frontend
-│   ├── src/
-│   │   ├── components/     # React components
-│   │   └── App.tsx         # Main app component
-│   └── package.json
-├── server/                 # Node.js backend
-│   ├── routes/            # API route handlers
-│   ├── services/          # Core business logic
-│   │   ├── GherkinService.js
-│   │   ├── McpService.js
-│   │   └── TestExecutionService.js
-│   ├── scripts/           # Generated test scripts (auto-created)
-│   └── index.js           # Server entry point
-└── package.json           # Root package configuration
+- Setup guide: [COHERE_SETUP.md](COHERE_SETUP.md)
 ```
 
-## 🧪 Example Workflow
-
-1. **Input:**
-   - URL: `https://example.com/login`
-   - Instructions: "Test login functionality with valid and invalid credentials"
-
-2. **Generated Gherkin:**
-   ```gherkin
-   Feature: Login Functionality Test
-     Scenario: Valid login credentials
-       Given I navigate to the login page
-       When I enter valid username and password
-       Then I should be redirected to the dashboard
-   ```
-
-3. **Generated Python Script:**
-   ```python
-   # Playwright automation script with proper assertions
-   # Error handling and comprehensive reporting
-   ```
 
 4. **Test Report:**
    - Execution summary with pass/fail status
@@ -174,14 +133,14 @@ easycode/
    - Detailed error messages if any
    - Performance metrics
 
-## 🔒 Security Considerations
+##  Security Considerations
 
 - API key management through environment variables
 - Input validation and sanitization
 - Rate limiting on API endpoints
 - Safe script execution in isolated environment
 
-## 🤝 Contributing
+##  Contributing
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
@@ -189,19 +148,19 @@ easycode/
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### Common Issues
 
 1. **"Using demo mode" in console**
-   - ✅ **This is normal!** System works fine in demo mode
+   - **This is normal!** System works fine in demo mode
    - Get Cohere API key for AI-powered features: [COHERE_SETUP.md](COHERE_SETUP.md)
 
 2. **Playwright browsers not found**
-   - ✅ **Already fixed!** Browsers installed automatically
+   - **Already fixed!** Browsers installed automatically
 
 3. **Python script errors**
-   - ✅ **Already fixed!** String escaping corrected
+   - **Already fixed!** String escaping corrected
 
 4. **Port 5000 already in use**
    ```powershell
@@ -211,30 +170,30 @@ easycode/
 
 ### Getting Help
 
-📖 **Full troubleshooting guide**: [SETUP_COMPLETE.md](SETUP_COMPLETE.md)
+**Full troubleshooting guide**: [SETUP_COMPLETE.md](SETUP_COMPLETE.md)
 
 - Check the [Issues](../../issues) page for known problems
 - Create a new issue for bugs or feature requests
 - Refer to the [API documentation](#-api-endpoints) for integration details
-## 🚀 Current Status
+## Current Status
 
-✅ **All systems operational and ready to use!**
+ **All systems operational and ready to use!**
 
-- ✅ React frontend installed and configured
-- ✅ Node.js backend with Express API
-- ✅ Playwright browsers installed (Node.js + Python)
-- ✅ Python environment configured
-- ✅ LangChain + Cohere integration ready
-- ✅ Demo mode working (no API key needed)
-- ⚠️ **Optional**: Add Cohere API key for AI features ([5 min setup](COHERE_SETUP.md))
+- React frontend installed and configured
+- Node.js backend with Express API
+- Playwright browsers installed (Node.js + Python)
+- Python environment configured
+- LangChain + Cohere integration ready
+- Demo mode working (no API key needed)
+- **Optional**: Add Cohere API key for AI features ([5 min setup](COHERE_SETUP.md))
 
-## 📚 Documentation
+## Documentation
 
 - **[SETUP_COMPLETE.md](SETUP_COMPLETE.md)** - Complete setup guide, features, troubleshooting
 - **[COHERE_SETUP.md](COHERE_SETUP.md)** - Get your FREE AI API key (optional)
 - **[.github/copilot-instructions.md](.github/copilot-instructions.md)** - Architecture overview
 
-## 🚀 Next Steps
+## Next Steps
 
 1. **Start the app**: `npm run dev`
 2. **Try demo mode**: Test with any website (works without API key)
